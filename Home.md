@@ -1,4 +1,4 @@
-![웹정보 플젝](https://github.com/hjkim15/webProject_PillGood/blob/721c45b894e0689b15c5ea9e4af7709a5745b3b5/docx/title%20pg.pdf)
+![웹정보 플젝](https://github.com/hjkim15/webProject_PillGood/blob/d5c48505637e08dba58561ae4e40dddce553b8c6/docx/title%20pg.png)
 
 Welcome to the webProject_PillGood wiki!
 
